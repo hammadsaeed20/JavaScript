@@ -24,7 +24,10 @@
 // console.log(result);
 // }
 
-let DOB = +prompt("Enter Your Age");
-let findDOB = String(DOB - 2026);
-let result = findDOB.slice(1);
-console.log(result);
+// let DOB = +prompt("Enter Your Age");
+// let findDOB = String(DOB - 2026);
+// let result = findDOB.slice(1);
+// console.log(result);
+
+let nam = "hammad";
+let first = nam.slice(4).toUpperCase()+nam.slice(1)
