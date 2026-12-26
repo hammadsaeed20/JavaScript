@@ -29,6 +29,8 @@
 // let result = findDOB.slice(1);
 // console.log(result);
 
-let nam = "hammad";
-let first = nam.slice(0, 1).toUpperCase() + nam.slice(1);
-console.log(first)
+// let nam = "hammad";
+// let first = nam.slice(0, 1).toUpperCase() + nam.slice(1);
+// console.log(first)
+
+
