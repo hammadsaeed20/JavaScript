@@ -10,12 +10,12 @@
 // }
 
 
-// For Loop
-// let array = [" hammad", " aliyan",  " rayyan"]
-// for (let i = 0; i < array.length; i++){
-//   console.log("Muhammad" + array[i]);
-// }
 
-// for (let i = 0; i < 8; i++) {
-//   console.log(i)
-// }
+let array = [" hammad", " aliyan",  " rayyan"]
+for (let i = 0; i < array.length; i++){
+  console.log("Muhammad" + array[i]);
+}
+
+for (let i = 0; i < 8; i++) {
+  console.log(i)
+}
